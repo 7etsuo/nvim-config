@@ -108,6 +108,11 @@ For more UI demos, check [here](https://github.com/jdhao/nvim-config/issues/15).
 <img src="https://user-images.githubusercontent.com/16662357/128590006-0fc1451f-fac1-49b2-bb95-8aba21bfa44e.gif" width="800">
 </p>
 
+## Donation wallets
+1. 5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump
+2. AZQWkaGw5UiHRATBCMMW7AnrLTWVuxUc6vHtCzsvY3LW
+Donations accepted in Solana currency ONLY.
+
 ## Git add, commit and push via fugitive.vim
 
 <p align="center">
